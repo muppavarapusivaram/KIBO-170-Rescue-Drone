@@ -1,0 +1,145 @@
+{
+  "codename": "KIBO-170 (Plan B \u2014 Rev 3 Mission-Audited)",
+  "mission": "Sub-250g Offline Edge-AI Confined-Space Disaster Search & Rescue Scout",
+  "part_count": 30,
+  "all_solids_valid": true,
+  "outer_dimensions_mm": {
+    "length_x": 152.7,
+    "width_y": 152.7,
+    "height_z": 64.0
+  },
+  "wheelbase_mm": 115.97,
+  "rubble_gap_target_mm": [
+    200.0,
+    200.0
+  ],
+  "duct_id_mm": 66.5,
+  "prop_dia_mm": 63.5,
+  "prop_tip_clearance_mm": 1.5,
+  "cad_structural_masses_g": {
+    "carbon_spine_g": 14.5,
+    "pa12cf_ducts_g": 20.31,
+    "pa12cf_canopy_g": 15.16,
+    "alu_heatsink_g": 10.73,
+    "pa12cf_rollcage_g": 1.15,
+    "pa12cf_skids_g": 5.13,
+    "total_structure_g": 66.98
+  },
+  "camera_locations_mm": {
+    "Sony_IMX412_12MP_RGB": "Front-Left inside open visor (+X = +37.2, Y = +6.5, Z = +26.0 mm) \u2014 Sapphire-Blue Glass Lens (+72/-41 deg FOV)",
+    "FLIR_Lepton_35_Thermal": "Front-Right inside open visor (+X = +36.3, Y = -6.5, Z = +26.0 mm) \u2014 Copper-Gold Housing + Dark Germanium Lens (+65/-38 deg FOV)",
+    "Downward_OV9281_VIO": "Front chin of lower landing skid (+X = +32.2, Y = 0.0, Z = -19.0 mm, recessed 0.2 mm above skids) \u2014 174.5-deg Unobstructed Downward VIO + ToF Optic",
+    "Front_VL53L5CX_ToF": "Front brow hood (+X = +35.5, Y = 0.0, Z = +34.3 mm) \u2014 64-Zone Forward 3D Obstacle Depth Grid"
+  },
+  "components": [
+    {
+      "id": 1,
+      "name": "Toray 3K Carbon Unibody Spine (2.0mm CAD)",
+      "qty": 1,
+      "unit_g": 14.5,
+      "total_g": 14.5
+    },
+    {
+      "id": 2,
+      "name": "SLS PA12-CF Curved Armor Ducts (CAD)",
+      "qty": 1,
+      "unit_g": 20.31,
+      "total_g": 20.31
+    },
+    {
+      "id": 3,
+      "name": "PA12-CF Canopy + Roll-Cage + Skids + Alu Heatsink (CAD)",
+      "qty": 1,
+      "unit_g": 32.17,
+      "total_g": 32.17
+    },
+    {
+      "id": 4,
+      "name": "T-Motor F1404 4600KV Brushless Motors",
+      "qty": 4,
+      "unit_g": 8.6,
+      "total_g": 34.4
+    },
+    {
+      "id": 5,
+      "name": "Gemfan D63 2.5in 3-Blade PC Props",
+      "qty": 4,
+      "unit_g": 1.3,
+      "total_g": 5.2
+    },
+    {
+      "id": 6,
+      "name": "ModalAI VOXL 2 Mini (15 TOPS + PX4 DSP)",
+      "qty": 1,
+      "unit_g": 11.0,
+      "total_g": 11.0
+    },
+    {
+      "id": 7,
+      "name": "25A 4-in-1 BLHeli_32 Brushless ESC",
+      "qty": 1,
+      "unit_g": 6.0,
+      "total_g": 6.0
+    },
+    {
+      "id": 8,
+      "name": "FLIR Lepton 3.5 (160x120) + Sony IMX412 RGB",
+      "qty": 1,
+      "unit_g": 6.7,
+      "total_g": 6.7
+    },
+    {
+      "id": 9,
+      "name": "Downward OV9281 VIO + 4x VL53L5CX (F/L/R/U) + Alt",
+      "qty": 1,
+      "unit_g": 7.0,
+      "total_g": 7.0
+    },
+    {
+      "id": 10,
+      "name": "2x Cree XP-G3 Searchlights + 16x RGB Halo + Buzzer",
+      "qty": 1,
+      "unit_g": 6.5,
+      "total_g": 6.5
+    },
+    {
+      "id": 11,
+      "name": "SX1262 LoRa Through-Wall Radio + Antenna",
+      "qty": 1,
+      "unit_g": 3.0,
+      "total_g": 3.0
+    },
+    {
+      "id": 12,
+      "name": "5V/4A Power Module + Ti Hardware + Harness",
+      "qty": 1,
+      "unit_g": 12.5,
+      "total_g": 12.5
+    },
+    {
+      "id": 13,
+      "name": "3S 11.4V 850mAh 95C LiHV Battery (XT30)",
+      "qty": 1,
+      "unit_g": 64.0,
+      "total_g": 64.0
+    }
+  ],
+  "nominal_auw_g": 223.28,
+  "conservative_design_auw_g": 233.3,
+  "max_thrust_g": 1140.0,
+  "twr_at_design_auw": 4.89,
+  "hover_throttle_pct": 26.2,
+  "disk_area_m2": 0.01267,
+  "disk_loading_g_cm2": 1.84,
+  "ideal_hover_power_w": 19.7,
+  "real_prop_hover_power_w": 51.8,
+  "avionics_ai_led_power_w": 11.0,
+  "total_hover_power_w": 62.8,
+  "usable_battery_wh": 7.75,
+  "estimated_flight_time_min": 7.4,
+  "inertia_kg_m2": {
+    "Ixx": 0.00043,
+    "Iyy": 0.00043,
+    "Izz": 0.00078
+  }
+}

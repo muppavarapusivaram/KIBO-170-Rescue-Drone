@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv_ai/
+.cache/
+.hf_cache/
+.yolo_cfg/
+ai_brain/captures/*.jpg
+ai_brain/captures/*.png
+
+# Unreal Engine 5 Build Artifacts
+simulator_ue5/Binaries/
+simulator_ue5/DerivedDataCache/
+simulator_ue5/Intermediate/
+simulator_ue5/Saved/
+simulator_ue5/Content/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
