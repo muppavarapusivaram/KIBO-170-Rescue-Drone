@@ -13,7 +13,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -39,13 +39,29 @@ code {
 .nav { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-size: 1.12rem; letter-spacing: 0.16em; }
 .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
-.nav-links { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.nav-right { display: flex; align-items: center; gap: 16px; }
+.nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
 .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
 .nav-links a:hover { color: var(--text); }
 .btn-nav {
   padding: 7px 14px; border-radius: 8px;
   background: rgba(34, 211, 238, 0.12); border: 1px solid rgba(34, 211, 238, 0.35);
   color: #cffafe !important;
+}
+.lang-switch {
+  display: inline-flex; align-items: center; padding: 3px;
+  background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
+  border-radius: 999px; gap: 2px;
+}
+.lang-btn {
+  border: none; background: transparent; color: var(--muted);
+  font-family: inherit; font-size: 0.78rem; font-weight: 600;
+  padding: 5px 11px; border-radius: 999px; cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+.lang-btn.active {
+  background: linear-gradient(135deg, #06b6d4, #22d3ee);
+  color: #04131a;
 }
 
 /* HERO */
