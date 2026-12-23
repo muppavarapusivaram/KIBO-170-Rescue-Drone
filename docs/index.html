@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KIBO-170 — Sub-250g Autonomous Disaster Rescue UAV &amp; UE 5.8 AI Simulator</title>
-  <meta name="description" content="Open-source 233.3g autonomous confined-space disaster search & rescue micro-UAV with onboard Edge-AI, FLIR 36.5°C radiometric thermal vision, 3D CAD, and standalone Unreal Engine 5.8 simulator." />
+  <title>KIBO-170 — Autonomous Confined-Space Rescue Micro-UAV</title>
+  <meta name="description" content="Open-source 233 g autonomous confined-space disaster search and rescue micro-UAV with 3D CAD, onboard Edge-AI, MAVLink v2, and Unreal Engine 5.8 simulator." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -21,12 +21,12 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#commercial" data-i18n="nav_film">Film</a>
-          <a href="#download" data-i18n="nav_download">Download Simulator</a>
+          <a href="#download" data-i18n="nav_download">Simulator</a>
           <a href="#viewer3d" data-i18n="nav_cad">3D CAD</a>
-          <a href="#gallery" data-i18n="nav_mission">Mission</a>
-          <a href="#specs" data-i18n="nav_specs">Specs &amp; BOM</a>
-          <a href="#ai" data-i18n="nav_ai">Edge AI</a>
-          <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone" target="_blank" rel="noopener" class="btn-nav" data-i18n="nav_github">GitHub Repo</a>
+          <a href="#gallery" data-i18n="nav_mission">Design</a>
+          <a href="#specs" data-i18n="nav_specs">Specs</a>
+          <a href="#ai" data-i18n="nav_ai">Autonomy</a>
+          <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone" target="_blank" rel="noopener" class="btn-nav" data-i18n="nav_github">GitHub</a>
         </div>
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button id="langEn" class="lang-btn active" type="button">EN</button>
@@ -39,54 +39,51 @@
   <!-- HERO SECTION -->
   <section id="top" class="hero">
     <div class="hero-bg">
-      <img src="media/hero_kibo170_studio.jpg" alt="KIBO-170 Studio Hero" />
+      <img src="media/hero_kibo170_studio.jpg" alt="KIBO-170 Rescue Micro-UAV" />
       <div class="hero-vignette"></div>
     </div>
     <div class="container hero-content">
-      <div class="pill" data-i18n="hero_pill">OPEN-SOURCE DISASTER ROBOTICS · MIT LICENSE · v1.0</div>
+      <div class="pill" data-i18n="hero_pill">OPEN-SOURCE RESCUE UAV · MIT LICENSE · v1.0</div>
       <h1>K I B O - 1 7 0</h1>
-      <p class="hero-sub" data-i18n-html="hero_sub">
-        Sub-250g (<code>233.3 g</code>) enclosed-duct autonomous disaster search &amp; rescue micro-UAV.
-        Threads <strong>200 mm</strong> rubble fractures with <strong>Zero GPS</strong>, onboard <strong>DAgger Edge-AI</strong>,
-        and <strong>36.5°C FLIR Lepton 3.5</strong> radiometric thermal fusion.
+      <p class="hero-sub" data-i18n="hero_sub">
+        A 233 g enclosed-duct autonomous micro-UAV designed to search collapsed buildings without GPS.
       </p>
       <div class="hero-cta">
-        <a href="#download" class="btn btn-primary" data-i18n="cta_download">Download Windows Simulator (v1.0)</a>
-        <a href="#commercial" class="btn btn-glass" data-i18n="cta_film">Watch Flagship Film</a>
-        <a href="#viewer3d" class="btn btn-outline" data-i18n="cta_cad">Inspect Live 3D CAD</a>
+        <a href="#download" class="btn btn-primary" data-i18n="cta_download">Download Simulator</a>
+        <a href="#commercial" class="btn btn-glass" data-i18n="cta_film">Watch Film</a>
+        <a href="#viewer3d" class="btn btn-outline" data-i18n="cta_cad">3D Model</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-val">233.3 g</span>
-          <span class="stat-lbl" data-i18n="stat_auw">Sub-250g Design AUW</span>
+          <span class="stat-lbl" data-i18n="stat_auw">Takeoff Weight</span>
         </div>
         <div class="stat">
           <span class="stat-val">152.9 mm</span>
-          <span class="stat-lbl" data-i18n="stat_size">Armored Duct Footprint</span>
+          <span class="stat-lbl" data-i18n="stat_size">Outer Width</span>
         </div>
         <div class="stat">
           <span class="stat-val">4.89×</span>
-          <span class="stat-lbl" data-i18n="stat_twr">Thrust-to-Weight Ratio</span>
+          <span class="stat-lbl" data-i18n="stat_twr">Thrust / Weight</span>
         </div>
         <div class="stat">
           <span class="stat-val">96.89%</span>
-          <span class="stat-lbl" data-i18n="stat_dagger">DAgger Pilot Collision-Free</span>
+          <span class="stat-lbl" data-i18n="stat_dagger">Collision-Free</span>
         </div>
         <div class="stat">
           <span class="stat-val">0.924</span>
-          <span class="stat-lbl" data-i18n="stat_yolo">YOLOv8-416 mAP50</span>
+          <span class="stat-lbl" data-i18n="stat_yolo">Detection mAP50</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FLAGSHIP COMMERCIAL SECTION -->
+  <!-- FILM SECTION -->
   <section id="commercial" class="section">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="film_eyebrow">FLAGSHIP REVEAL · 43.5s</span>
-        <h2 data-i18n="film_title">Designed for the Cracks Humans Cannot Reach</h2>
-        <p data-i18n="film_desc">Zero-gravity 15-part CAD reveal, dual-spectrum optics ignition, third-person rebar breach, fire avoidance, and radiometric FLIR 36.5°C survivor lock.</p>
+        <span class="eyebrow" data-i18n="film_eyebrow">OVERVIEW FILM</span>
+        <h2 data-i18n="film_title">Built for Spaces Teams Cannot Reach</h2>
       </div>
       <div class="video-frame">
         <video id="commercialVideo" controls playsinline preload="metadata" poster="media/hero_brand_finale.jpg">
@@ -95,92 +92,92 @@
         </video>
       </div>
       <div class="video-meta">
-        <span data-i18n="film_meta">Stream preview: 720p H.264 · Stereo AAC</span>
-        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/releases/latest/download/KIBO170_Flagship_Commercial_1080p.mp4" class="link-cyan" data-i18n="film_dl">Download Full Broadcast 1080p Master (81.5 MB) →</a>
+        <span data-i18n="film_meta">720p web preview</span>
+        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/releases/latest/download/KIBO170_Flagship_Commercial_1080p.mp4" class="link-cyan" data-i18n="film_dl">Download 1080p master (81.5 MB) →</a>
       </div>
     </div>
   </section>
 
-  <!-- ONE-CLICK DOWNLOAD & INSTALL SIMULATOR -->
+  <!-- SIMULATOR DOWNLOAD SECTION -->
   <section id="download" class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="dl_eyebrow">UNREAL ENGINE 5.8 DIGITAL TWIN · STANDALONE WINDOWS BUILD</span>
-        <h2 data-i18n="dl_title">Download &amp; Run in Two Double-Clicks</h2>
-        <p data-i18n="dl_desc">No Unreal Engine installation required. Extract one clean folder, double-click Setup, and watch KIBO-170's real local AI brain sweep a 2-floor collapsed burning building live on your PC.</p>
+        <span class="eyebrow" data-i18n="dl_eyebrow">UNREAL ENGINE 5.8 SIMULATOR</span>
+        <h2 data-i18n="dl_title">Run the Simulator on Windows</h2>
+        <p data-i18n="dl_desc">Pre-packaged with the local AI pilot and survivor detector. No Unreal Engine installation required.</p>
       </div>
 
       <div class="download-grid">
         <div class="dl-card dl-featured">
-          <div class="dl-badge" data-i18n="dl_badge_rec">RECOMMENDED · ALL-IN-ONE PACKAGE</div>
-          <h3 data-i18n="dl_sim_title">KIBO-170 Standalone Simulator (Windows 64-bit)</h3>
-          <p data-i18n-html="dl_sim_desc">Includes the compiled <strong>Unreal Engine 5.8 Shipping Executable (<code>Kibo170Sim.exe</code>)</strong>, portable local AI Brain, trained <code>DAgger v6</code> &amp; <code>YOLOv8-416</code> weights, and automated 1-click setup/launcher scripts.</p>
+          <div class="dl-badge" data-i18n="dl_badge_rec">WINDOWS 64-BIT</div>
+          <h3 data-i18n="dl_sim_title">Standalone Simulator (v1.0)</h3>
+          <p data-i18n-html="dl_sim_desc">Includes the compiled Unreal Engine 5.8 build (<code>Kibo170Sim.exe</code>), local Python AI brain, trained weights, and setup scripts.</p>
           <ul class="dl-list">
-            <li data-i18n="dl_li1">Zero Unreal Engine 5 installation needed</li>
-            <li data-i18n="dl_li2">Real-time 2-floor photogrammetry collapse + underground flood hole</li>
-            <li data-i18n="dl_li3">Live TCP AI bridge (11–15 Hz) with YOLOv8 + FLIR 36.5°C HUD</li>
+            <li data-i18n="dl_li1">No Unreal Engine required</li>
+            <li data-i18n="dl_li2">Two-floor collapsed building with basement descent</li>
+            <li data-i18n="dl_li3">Live local AI control and MAVLink v2 telemetry (QGroundControl)</li>
             <li data-i18n="dl_li4">Windows 10/11 64-bit · DirectX 12 · Python 3.10–3.12</li>
           </ul>
           <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/releases/latest/download/KIBO170_Rescue_Simulator_Windows_v1.0.zip" class="btn btn-primary btn-block" data-i18n="dl_sim_btn">
-            Download KIBO170_Rescue_Simulator_Windows_v1.0.zip
+            Download Windows Build (ZIP)
           </a>
         </div>
 
         <div class="dl-side-stack">
           <div class="dl-card">
-            <div class="dl-badge badge-subtle" data-i18n="dl_badge_cad">PARAMETRIC CAD</div>
-            <h3 data-i18n="dl_cad_title">Complete 3D CAD Package (STEP + STL)</h3>
-            <p data-i18n="dl_cad_desc">Full B-Rep assembly, cross-section model, exploded parts map, 15 individual 3D-printable/CNC STL parts, and Build123d source scripts.</p>
+            <div class="dl-badge badge-subtle" data-i18n="dl_badge_cad">3D CAD</div>
+            <h3 data-i18n="dl_cad_title">CAD Files (STEP &amp; STL)</h3>
+            <p data-i18n="dl_cad_desc">Complete assembly, cross-section model, 15 individual parts, and Build123d scripts.</p>
             <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/releases/latest/download/KIBO170_Complete_CAD_Package_STEP_STL.zip" class="btn btn-outline btn-block" data-i18n="dl_cad_btn">
-              Download CAD Bundle (STEP / STL)
+              Download CAD Package
             </a>
           </div>
           <div class="dl-card">
-            <div class="dl-badge badge-subtle" data-i18n="dl_badge_src">FULL SOURCE CODE</div>
-            <h3 data-i18n="dl_src_title">GitHub Open-Source Repository</h3>
-            <p data-i18n-html="dl_src_desc">Clone all UE 5.8 C++17 source code, PyTorch DAgger &amp; YOLOv8 training pipelines, trained <code>.pt</code> weights, and Blender Cycles VFX scripts.</p>
+            <div class="dl-badge badge-subtle" data-i18n="dl_badge_src">SOURCE CODE</div>
+            <h3 data-i18n="dl_src_title">GitHub Repository</h3>
+            <p data-i18n="dl_src_desc">UE 5.8 C++ source, PyTorch and YOLOv8 training pipelines, trained weights, and MAVLink bridge.</p>
             <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone" target="_blank" rel="noopener" class="btn btn-outline btn-block" data-i18n="dl_src_btn">
-              Browse Source on GitHub →
+              View on GitHub →
             </a>
           </div>
         </div>
       </div>
 
-      <!-- STEP-BY-STEP DOUBLE-CLICK INSTALL GUIDE -->
+      <!-- QUICK START -->
       <div class="steps-card">
-        <h3 data-i18n="steps_title">Professional 3-Step Installation &amp; Launch Guide</h3>
+        <h3 data-i18n="steps_title">Quick Start</h3>
         <div class="steps-grid">
           <div class="step-item">
             <div class="step-num">01</div>
-            <h4 data-i18n="step1_title">Extract Single Folder</h4>
-            <p data-i18n-html="step1_desc">Unzip <code>KIBO170_Rescue_Simulator_Windows_v1.0.zip</code> anywhere on your drive (e.g. <code>D:\KIBO170_Rescue_Simulator\</code>).</p>
+            <h4 data-i18n="step1_title">Extract</h4>
+            <p data-i18n-html="step1_desc">Unzip <code>KIBO170_Rescue_Simulator_Windows_v1.0.zip</code> to any folder.</p>
           </div>
           <div class="step-item">
             <div class="step-num">02</div>
-            <h4 data-i18n="step2_title">Double-Click Setup</h4>
-            <p data-i18n-html="step2_desc">Run <code>1_Setup_KIBO170_AI.bat</code> once. It builds an isolated <code>.venv</code> and installs PyTorch, YOLOv8, and OpenCV automatically.</p>
+            <h4 data-i18n="step2_title">Setup</h4>
+            <p data-i18n-html="step2_desc">Run <code>1_Setup_KIBO170_AI.bat</code> once to create a local virtual environment and install dependencies.</p>
           </div>
           <div class="step-item">
             <div class="step-num">03</div>
-            <h4 data-i18n="step3_title">Double-Click Launch</h4>
-            <p data-i18n-html="step3_desc">Run <code>2_Launch_KIBO170_Simulator.bat</code>. Both the local AI Brain and UE 5.8 Simulator launch &amp; pair instantly. Press <code>P</code> to toggle AI/Manual.</p>
+            <h4 data-i18n="step3_title">Launch</h4>
+            <p data-i18n-html="step3_desc">Run <code>2_Launch_KIBO170_Simulator.bat</code>. Press <code>P</code> inside the simulator to switch between AI and manual flight.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- INTERACTIVE LIVE 3D CAD VIEWER -->
+  <!-- INTERACTIVE 3D CAD VIEWER -->
   <section id="viewer3d" class="section">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="cad_eyebrow">INTERACTIVE 3D HARDWARE INSPECTOR · 33 VALID B-REP SOLIDS</span>
-        <h2 data-i18n="cad_title">Spin &amp; Inspect the Exact KIBO-170 CAD Model</h2>
-        <p data-i18n-html="cad_desc">Real-time WebGL STL preview of <code>kibo170_complete_drone.stl</code> (152.9 × 152.9 × 64.0 mm, 0 collisions). Drag to orbit, scroll to zoom.</p>
+        <span class="eyebrow" data-i18n="cad_eyebrow">3D MODEL</span>
+        <h2 data-i18n="cad_title">Interactive CAD Preview</h2>
+        <p data-i18n="cad_desc">152.9 × 152.9 × 64.0 mm. Drag to rotate, scroll to zoom.</p>
       </div>
       <div class="cad-viewer-wrap">
         <div id="stlViewport" class="stl-viewport">
-          <div id="stlLoader" class="stl-loader" data-i18n="cad_loading">Loading 3D KIBO-170 CAD Mesh...</div>
+          <div id="stlLoader" class="stl-loader" data-i18n="cad_loading">Loading 3D model...</div>
         </div>
         <div class="cad-controls">
           <button id="btnAutoSpin" class="ctrl-btn active">Auto-Rotate: ON</button>
@@ -192,52 +189,52 @@
     </div>
   </section>
 
-  <!-- MISSION & HARDWARE VISUAL GALLERY -->
+  <!-- DESIGN & MISSION GALLERY -->
   <section id="gallery" class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="gal_eyebrow">HARDWARE ARCHITECTURE &amp; MISSION VISUALS</span>
-        <h2 data-i18n="gal_title">Built for Extreme Confined-Space Survival</h2>
+        <span class="eyebrow" data-i18n="gal_eyebrow">DESIGN &amp; SIMULATION</span>
+        <h2 data-i18n="gal_title">Inside KIBO-170</h2>
       </div>
       <div class="gallery-grid">
         <figure class="g-card">
-          <img src="media/exploded_zero_g_cad.jpg" alt="Zero-G 15-Part Exploded CAD" loading="lazy" />
-          <figcaption><strong data-i18n="g1_t">15-Part Zero-G Exploded CAD</strong><span data-i18n="g1_d">SLS PA12-CF armor shrouds, 3K carbon unibody spine &amp; titanium heatsink</span></figcaption>
+          <img src="media/exploded_zero_g_cad.jpg" alt="Internal Layout" loading="lazy" />
+          <figcaption><strong data-i18n="g1_t">Internal Layout</strong><span data-i18n="g1_d">PA12-CF prop ducts, 3K carbon spine, and aluminum heatsink</span></figcaption>
         </figure>
         <figure class="g-card">
-          <img src="media/macro_dual_optics.jpg" alt="Macro Dual Optics" loading="lazy" />
-          <figcaption><strong data-i18n="g2_t">Dual-Spectrum Rescue Visor</strong><span data-i18n="g2_d">FLIR Lepton 3.5 LWIR + Sony IMX412 12MP RGB + 65mm ducted props</span></figcaption>
+          <img src="media/macro_dual_optics.jpg" alt="Front Sensor Bay" loading="lazy" />
+          <figcaption><strong data-i18n="g2_t">Front Sensor Bay</strong><span data-i18n="g2_d">FLIR Lepton 3.5 thermal camera and Sony IMX412 RGB optics</span></figcaption>
         </figure>
         <figure class="g-card">
-          <img src="media/mission_rebar_breach.jpg" alt="Rebar Wall Breach" loading="lazy" />
-          <figcaption><strong data-i18n="g3_t">152.9 mm Confined-Space Breach</strong><span data-i18n="g3_d">47.1 mm clearance margin inside 200×200 mm fractured concrete openings</span></figcaption>
+          <img src="media/mission_rebar_breach.jpg" alt="Confined-Space Entry" loading="lazy" />
+          <figcaption><strong data-i18n="g3_t">Confined-Space Entry</strong><span data-i18n="g3_d">152.9 mm width fits through 200 mm structural cracks</span></figcaption>
         </figure>
         <figure class="g-card">
-          <img src="media/mission_flooded_slam.jpg" alt="Zero-GPS 3D SLAM" loading="lazy" />
-          <figcaption><strong data-i18n="g4_t">Zero-GPS 3D Wavefront SLAM</strong><span data-i18n="g4_d">5× VL53L5CX 8×8 ToF arrays + downward OV9281 optical-flow VIO</span></figcaption>
+          <img src="media/mission_flooded_slam.jpg" alt="GPS-Denied Navigation" loading="lazy" />
+          <figcaption><strong data-i18n="g4_t">GPS-Denied Navigation</strong><span data-i18n="g4_d">Five VL53L5CX ToF arrays paired with downward optical-flow VIO</span></figcaption>
         </figure>
         <figure class="g-card">
-          <img src="media/mission_fire_avoidance.jpg" alt="Fire Hazard Avoidance" loading="lazy" />
-          <figcaption><strong data-i18n="g5_t">Edge-AI Fire &amp; Obstacle Avoidance</strong><span data-i18n="g5_d">DAgger 3D neural policy banks autonomously around active hazards</span></figcaption>
+          <img src="media/mission_fire_avoidance.jpg" alt="Hazard Avoidance" loading="lazy" />
+          <figcaption><strong data-i18n="g5_t">Hazard Avoidance</strong><span data-i18n="g5_d">Real-time 3D obstacle and fire avoidance during indoor sweep</span></figcaption>
         </figure>
         <figure class="g-card">
-          <img src="media/mission_flir_thermal_lock.jpg" alt="FLIR 36.5C Thermal Lock" loading="lazy" />
-          <figcaption><strong data-i18n="g6_t">36.5°C Radiometric Thermal Lock</strong><span data-i18n="g6_d">Zero-duplicate 3D world pinning &amp; sub-GHz LoRa coordinate relay</span></figcaption>
+          <img src="media/mission_flir_thermal_lock.jpg" alt="Thermal Detection" loading="lazy" />
+          <figcaption><strong data-i18n="g6_t">Thermal Detection</strong><span data-i18n="g6_d">36.5°C radiometric lock with 3D coordinate relay via MAVLink</span></figcaption>
         </figure>
       </div>
 
       <div class="blueprint-box">
-        <img src="media/engineering_blueprint_poster.jpg" alt="KIBO-170 Complete Engineering Blueprint Poster" loading="lazy" />
+        <img src="media/engineering_blueprint_poster.jpg" alt="KIBO-170 Engineering Blueprint" loading="lazy" />
       </div>
     </div>
   </section>
 
-  <!-- AEROSPACE BOM & PHYSICS SPECS -->
+  <!-- SPECS & BOM -->
   <section id="specs" class="section">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="spec_eyebrow">CAD-MEASURED &amp; DATASHEET AUDITED</span>
-        <h2 data-i18n="spec_title">Complete Parts List &amp; Aerodynamic Mathematics</h2>
+        <span class="eyebrow" data-i18n="spec_eyebrow">SPECIFICATIONS</span>
+        <h2 data-i18n="spec_title">Bill of Materials &amp; Flight Dynamics</h2>
       </div>
 
       <div class="specs-layout">
@@ -246,7 +243,7 @@
             <thead>
               <tr>
                 <th>#</th>
-                <th data-i18n="th_comp">Aerospace Component</th>
+                <th data-i18n="th_comp">Component</th>
                 <th data-i18n="th_qty">Qty</th>
                 <th data-i18n="th_unit">Unit</th>
                 <th data-i18n="th_tot">Total</th>
@@ -255,7 +252,7 @@
             <tbody id="bomBody"></tbody>
             <tfoot>
               <tr>
-                <td colspan="2"><strong data-i18n="bom_total_lbl">Nominal AUW / Conservative Design AUW (+10 g)</strong></td>
+                <td colspan="2"><strong data-i18n="bom_total_lbl">Nominal / Design AUW (+10 g margin)</strong></td>
                 <td><strong>33</strong></td>
                 <td>—</td>
                 <td><strong>223.3 g / 233.3 g</strong></td>
@@ -266,22 +263,22 @@
 
         <div class="math-stack">
           <div class="math-card">
-            <h4 data-i18n="math1_title">Propulsion &amp; Thrust Authority</h4>
+            <h4 data-i18n="math1_title">Propulsion</h4>
             <ul>
               <li><span data-i18n="m1_1">Max Static Thrust (4× 285 g)</span><strong>1,140 g (11.18 N)</strong></li>
-              <li><span data-i18n="m1_2">Thrust-to-Weight Ratio (233.3 g)</span><strong>4.89×</strong></li>
+              <li><span data-i18n="m1_2">Thrust-to-Weight Ratio</span><strong>4.89×</strong></li>
               <li><span data-i18n="m1_3">Hover Throttle</span><strong>26.2%</strong></li>
               <li><span data-i18n="m1_4">Max Vertical Acceleration</span><strong>38.2 m/s² (3.89 G)</strong></li>
               <li><span data-i18n="m1_5">Disk Loading (0.01267 m²)</span><strong>1.84 g/cm²</strong></li>
             </ul>
           </div>
           <div class="math-card">
-            <h4 data-i18n="math2_title">Power, Endurance &amp; 6-DOF Inertia</h4>
+            <h4 data-i18n="math2_title">Power &amp; Inertia</h4>
             <ul>
-              <li><span data-i18n="m2_1">Real Prop Hover Power (η=0.38)</span><strong>51.8 W</strong></li>
-              <li><span data-i18n="m2_2">Edge AI + FLIR + LEDs + LoRa</span><strong>11.0 W</strong></li>
-              <li><span data-i18n="m2_3">Total Hover Draw (11.4 V 3S LiHV)</span><strong>62.8 W (5.51 A)</strong></li>
-              <li><span data-i18n="m2_4">Estimated Search Endurance</span><strong>7.4 min (~444 m)</strong></li>
+              <li><span data-i18n="m2_1">Propulsion Hover Power (η=0.38)</span><strong>51.8 W</strong></li>
+              <li><span data-i18n="m2_2">Avionics, AI, LEDs &amp; LoRa</span><strong>11.0 W</strong></li>
+              <li><span data-i18n="m2_3">Total Hover Draw (11.4 V 3S)</span><strong>62.8 W (5.51 A)</strong></li>
+              <li><span data-i18n="m2_4">Estimated Endurance</span><strong>7.4 min (~444 m)</strong></li>
               <li><span data-i18n="m2_5">Inertia (Ixx / Iyy / Izz)</span><strong>4.3 / 4.3 / 7.8 ×10⁻⁴</strong></li>
             </ul>
           </div>
@@ -290,36 +287,36 @@
     </div>
   </section>
 
-  <!-- EDGE AI ARCHITECTURE & LIVE BENCHMARK -->
+  <!-- AUTONOMY ARCHITECTURE -->
   <section id="ai" class="section section-alt">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="ai_eyebrow">CLOSED-LOOP AUTONOMY · ZERO CLOUD</span>
-        <h2 data-i18n="ai_title">Real Local AI Brain &amp; Verified 2-Floor Rescue Proof</h2>
+        <span class="eyebrow" data-i18n="ai_eyebrow">AUTONOMY</span>
+        <h2 data-i18n="ai_title">Onboard AI Architecture</h2>
       </div>
       <div class="ai-grid">
         <div class="ai-cards">
           <div class="ai-card">
-            <h4 data-i18n="ai1_t">DAgger 3D Neural Flight Pilot (v6)</h4>
-            <p data-i18n-html="ai1_d">Trained via Dataset Aggregation across cluttered, burning 12-room benchmarks with narrow <code>1.15 m</code> concrete fractures. Achieves <strong>96.89% collision-free</strong> trajectory tracking using 320-ray ToF inputs.</p>
+            <h4 data-i18n="ai1_t">Flight Control (DAgger Pilot)</h4>
+            <p data-i18n="ai1_d">Neural flight policy trained across 12-room cluttered indoor environments using 320 ToF depth rays. Achieved 96.89% collision-free tracking in evaluation.</p>
             <code>ai_brain/models/kibo_neural_pilot_v4.pt (2.08 MB)</code>
           </div>
           <div class="ai-card">
-            <h4 data-i18n="ai2_t">4-Building Multi-Scale YOLOv8n-416 + FLIR</h4>
-            <p data-i18n-html="ai2_d">Fine-tuned survivor detector reaching <strong>mAP50 = 0.924</strong> at <strong>18.5 ms CPU</strong>, fused with ray-occluded <code>36.5°C</code> FLIR thermal verification and a 3.0 m sphere + 1.25 m ray-cone deduplicator.</p>
+            <h4 data-i18n="ai2_t">Perception (YOLOv8 + FLIR)</h4>
+            <p data-i18n="ai2_d">Fine-tuned YOLOv8n-416 (mAP50 0.924, 18.5 ms CPU) fused with ray-occluded 36.5°C thermal checks and 3D duplicate filtering.</p>
             <code>ai_brain/models/kibo_survivor_yolov8.pt (6.17 MB)</code>
           </div>
           <div class="ai-card">
-            <h4 data-i18n="ai3_t">2-Floor Wavefront SLAM &amp; Floor-Hole Descent</h4>
-            <p data-i18n="ai3_d">Builds live 40 m × 40 m multi-floor occupancy grids with Voronoi centerline A* pathing. Detects floor collapse holes via downward ToF edge rays (&gt;2.35 m drop) and autonomously descends to rescue basement victims.</p>
-            <code data-i18n="ai3_code">Verified Live: 7 Unique Survivors (3 Ground + 4 Basement, 0 Duplicates)</code>
+            <h4 data-i18n="ai3_t">Mapping &amp; GCS (2-Floor SLAM + MAVLink v2)</h4>
+            <p data-i18n="ai3_d">Multi-floor occupancy grid with Voronoi centerline A*, downward ToF floor-hole descent detection, and live MAVLink v2 telemetry to QGroundControl.</p>
+            <code>ai_brain/mavlink_gcs_bridge.py (UDP :14550)</code>
           </div>
         </div>
         <div class="slam-proof">
-          <img src="media/sim_2floor_slam_map.jpg" alt="Verified 2-Floor Wavefront SLAM Map" />
+          <img src="media/sim_2floor_slam_map.jpg" alt="2-Floor SLAM Test Run" />
           <div class="slam-caption">
-            <strong data-i18n="slam_t">Live Unseen 2-Floor Mission Capture</strong>
-            <p data-i18n="slam_d">11.3 Hz closed-loop · max_x = 12.70 m · min_z = −2.68 m basement descent · 6 rooms swept · 7 unique survivor 3D pins.</p>
+            <strong data-i18n="slam_t">2-Floor Test Run</strong>
+            <p data-i18n="slam_d">11.3 Hz closed-loop · 12.7 m range · −2.68 m basement descent · 6 rooms swept · 7 unique survivors located.</p>
           </div>
         </div>
       </div>
@@ -330,13 +327,13 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <strong data-i18n="foot_t">KIBO-170 Open-Source Rescue UAV</strong>
-        <p data-i18n="foot_d">MIT Licensed · Built by Sivaram Muppavarapu</p>
+        <strong data-i18n="foot_t">KIBO-170</strong>
+        <p data-i18n="foot_d">MIT License · Sivaram Muppavarapu</p>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone" target="_blank" rel="noopener" data-i18n="foot_repo">GitHub Repository</a>
+        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone" target="_blank" rel="noopener" data-i18n="foot_repo">GitHub</a>
         <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/releases/latest" target="_blank" rel="noopener" data-i18n="foot_rel">Releases</a>
-        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot_lic">MIT License</a>
+        <a href="https://github.com/muppavarapusivaram/KIBO-170-Rescue-Drone/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot_lic">License</a>
       </div>
     </div>
   </footer>
