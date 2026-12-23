@@ -174,8 +174,9 @@ flowchart LR
 KIBO-170-Rescue-Drone/
 ├── README.md                              # Complete documentation, specs, BOM & guides
 ├── LICENSE                                # MIT Open-Source License
-├── ai_brain/                              # Portable Local AI Brain (PyTorch + Ultralytics)
-│   ├── kibo_ai_brain.py                   # Live closed-loop AI pilot, SLAM & dual detector
+├── ai_brain/                              # Portable Local AI Brain (PyTorch + Ultralytics + MAVLink)
+│   ├── kibo_ai_brain.py                   # Live closed-loop AI pilot, SLAM, dual detector & MAVLink GCS stream
+│   ├── mavlink_gcs_bridge.py              # MAVLink v2 / QGroundControl UDP telemetry & survivor alert bridge
 │   ├── train_ai_pilot.py                  # DAgger 3D Neural Pilot training script
 │   ├── train_survivor_detector.py         # Multi-building YOLOv8n-416 fine-tuning script
 │   ├── rescue_console.py                  # Live telemetry console
@@ -214,7 +215,16 @@ pip install -r ai_brain/requirements.txt
 python ai_brain/kibo_ai_brain.py
 ```
 
-### 2. Retrain the Neural Flight Pilot or Survivor Detector
+### 2. Stream Live MAVLink v2 Telemetry to QGroundControl (GCS)
+`kibo_ai_brain.py` automatically publishes real-time **MAVLink v2** telemetry (`HEARTBEAT`, `SYS_STATUS`, `ATTITUDE`, `LOCAL_POSITION_NED`, `GLOBAL_POSITION_INT`, 5-axis `DISTANCE_SENSOR`, and `STATUSTEXT` survivor thermal lock alerts) over UDP (`127.0.0.1:14550`) for **QGroundControl** / PX4 GCS.
+
+To test the MAVLink v2 GCS stream standalone (no Unreal Engine required):
+```bash
+# Open QGroundControl (listens on UDP 14550 by default), then run:
+python ai_brain/mavlink_gcs_bridge.py --demo --duration 30
+```
+
+### 3. Retrain the Neural Flight Pilot or Survivor Detector
 ```bash
 # Train DAgger 3D Neural Pilot
 python ai_brain/train_ai_pilot.py

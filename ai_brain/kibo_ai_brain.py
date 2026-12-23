@@ -31,6 +31,7 @@ import numpy as np
 import torch
 
 from train_ai_pilot import KiboNeuralPilotV4
+from mavlink_gcs_bridge import MavlinkGCSBridge
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.dirname(BASE_DIR)
@@ -472,6 +473,8 @@ class KiboProAIBrain:
                 print(f"[AI CO-OP v5] Pilot v4 load note: {e}", flush=True)
 
         self.udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        mav_ep = os.environ.get("KIBO_MAVLINK_OUT", "udpout:127.0.0.1:14550")
+        self.mav = MavlinkGCSBridge(endpoint=mav_ep, enabled=(os.environ.get("KIBO_DISABLE_MAVLINK", "0") != "1"))
         self.running = True
         self.reset_mission()
 
@@ -644,6 +647,25 @@ class KiboProAIBrain:
             self.last_radar_t = now
             self.push_radar_to_ue5(floor_idx, x, y, yaw)
 
+        # Publish real-time MAVLink v2 telemetry & 5-axis VL53L5CX obstacle clearances to QGroundControl (UDP :14550)
+        tof_dirs = {
+            "F": float(np.min(tof[0:64])),
+            "L": float(np.min(tof[64:128])),
+            "R": float(np.min(tof[128:192])),
+            "U": float(np.min(tof[192:256])),
+            "D": float(np.min(tof[256:320])),
+        }
+        elapsed_s = max(0.0, now - self.mission_start_t)
+        est_batt = max(15.0, 100.0 - (elapsed_s / 444.0) * 80.0)
+        self.mav.publish_telemetry(
+            x_m=x, y_m=y, z_m=z, yaw_deg=yaw,
+            vx=self.prev_cmd[0], vy=self.prev_cmd[1], vz=self.prev_cmd[2],
+            battery_pct=est_batt, tof_min_dirs=tof_dirs,
+            survivors_found=len(self.survivors), floor_idx=floor_idx,
+            ai_active=bool(auto_on and ue_state == 2),
+        )
+        self.mav.poll_gcs_commands()
+
         if ue_state == 0:
             self.mission_start_t = now
             self.send_cmd(0, 0, 0, 0, halo=0, status="DISARMED — PRESS [SPACE] TO LAUNCH", boxes=boxes_out)
@@ -738,6 +760,7 @@ class KiboProAIBrain:
                 dual_str = "DUAL-YOLO+FLIR" if (cand["is_thermal"] and cand["rgb_confirmed"]) else ("FLIR-36.5C" if cand["is_thermal"] else "YOLO-RGB")
                 new_log = f"[{time.strftime('%H:%M:%S')}] S{sid} LOCKED [{fl_str}] ({lx:.1f}m,{ly:.1f}m) | {dual_str} {cand['conf']:.2f}"
                 print(f"[AI CO-OP v5] {new_log}", flush=True)
+                self.mav.send_survivor_lock(sid, lx, ly, sz, floor_idx, cand["conf"], dual_str)
                 break
 
         # Also check distant RGB-only FT-YOLO leads so Pilot flies closer to check for 36.5C heat!

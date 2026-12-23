@@ -3,3 +3,4 @@ opencv-python>=4.9.0
 torch>=2.2.0
 ultralytics>=8.2.0
 Pillow>=10.0.0
+pymavlink>=2.4.41
